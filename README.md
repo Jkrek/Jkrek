@@ -1,39 +1,26 @@
-### Hi there 👋
+<img src="banner.svg" width="100%" alt="Jared Krekeler · Applied AI and Machine Learning">
 
-# 💫 About Me:
-🚀 Applied AI Engineer Intern @ GE Aerospace<br>
-🎓 Computer Science & Statistics @ University of Cincinnati — graduating Fall 2026<br>
-🤖 I build and ship production ML/AI systems — LLM agents, RAG assistants, and computer vision<br>
-🏈 Flagship project: [DraftVision](https://github.com/Jkrek/DraftVision) — full-stack ML predicting NFL draft success for 9,000+ prospects ([live](https://draft.jkrek.com))<br>
-🎯 Seeking new-grad roles in ML/Applied AI Engineering, Data Science, and Software Engineering<br>
-✨ Fun fact: I've participated in 4 hackathons at the University of Cincinnati
+I’m an **Applied AI Engineer Intern at GE Aerospace**, where I work on manufacturing automation. Previously, I worked on simulation workflows at **P&G** and logistics analytics at **TQL**.
 
+I’m finishing a BS in Computer Science with a Statistics minor at the **University of Cincinnati** in **April 2027**. I’m looking for full-time AI and ML engineering roles.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/jkr3k) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jaredkrekeler) 
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@jkrek) 
+[Portfolio](https://portfolio.jkrek.com) · [LinkedIn](https://www.linkedin.com/in/jaredkrekeler/) · [Try DraftVision](https://draft.jkrek.com) · [View the backtest](https://draft.jkrek.com/backtest)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) 
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Jkrek&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Jkrek&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Jkrek&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## Selected projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | What you can explore |
+| --- | --- |
+| **[DraftVision](https://github.com/Jkrek/DraftVision)** | A weekly draft board for **15,000+ prospects**. See which features drive a prediction and how the model performed across six draft classes. |
+| **[Synthetic Fog, Real Fog](https://github.com/Jkrek/synthetic-fog-real-fog)** | Four detectors kept their ranking in real fog, but the apparent robustness gap nearly disappeared. Compare the images and scores. |
+| **[Quantum Macro Portfolio](https://github.com/Jkrek/quantum-macro-portfolio)** | Compare QAOA with classical solvers across economic regimes. A better formulation raised the optimal sampling rate from **5% to 41%** in simulation. |
+| **[RL Football Play Caller](https://github.com/Jkrek/rl-football-play-caller)** | Watch a simulated drive and compare a DQN with simple play-calling rules in a custom Gymnasium environment. |
+| **[Industrial Defect Inspection](https://github.com/Jkrek/industrial-defect-inspection)** | Inspect a surface, view the anomaly heatmap and try a faint scratch the texture detector misses. Includes a PatchCore variant and a Docker demo. |
+| **[RAG Evaluation Lab](https://github.com/Jkrek/rag-evaluation-lab)** | Trace wrong answers back to missing evidence or incomplete generation. Run a 16-question regression suite offline or connect a local model. |
 
----
-[![](https://visitcount.itsvg.in/api?id=Jkrek&icon=9&color=6)](https://visitcount.itsvg.in)
+## Technical focus
+
+- **Machine learning** · Python, PyTorch, scikit-learn, XGBoost, YOLO, reinforcement learning
+- **AI systems** · Retrieval-augmented generation, LLM agents, evaluation, workflow automation
+- **Engineering and data** · AWS Lambda, S3, Docker, GitHub Actions, Flask, React, SQL, Databricks
+
+I’m especially interested in how inspection models handle changing conditions and how to catch regressions before deploying a new model or prompt.
