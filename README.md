@@ -1,6 +1,6 @@
 <img src="banner.svg" width="100%" alt="Jared Krekeler · Applied AI and Machine Learning">
 
-I’m an **Applied AI Engineer Intern at GE Aerospace**, where I work on manufacturing automation. At **P&G**, I connected HEEDS and JMP to cut manual simulation setup time in half. At **TQL**, I fine-tuned a production XGBoost model that helps brokers price shipments.
+I’m an **Applied AI Engineer at GE Aerospace**, where I work on manufacturing automation. At **P&G**, I connected HEEDS and JMP to cut manual simulation setup time in half. At **TQL**, I fine-tuned a production XGBoost model that helps brokers price shipments.
 
 I’m finishing a BS in Computer Science with a Statistics minor at the **University of Cincinnati** in **April 2027**. I’m looking for full-time AI and ML engineering roles.
 
